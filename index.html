@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFB627">
+  <title>Какой ты фрукт?</title>
+  <meta property="og:title" content="Какой ты фрукт?">
+  <meta property="og:description" content="Научно доказано. Почти.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🥭</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Unbounded:wght@600;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="floaters" aria-hidden="true"></div>
+
+  <section class="screen active" id="start">
+    <div class="sticker tilt-l" id="start-sticker"></div>
+    <h1 class="mega" id="start-title"></h1>
+    <button class="btn btn-big" id="start-btn"></button>
+  </section>
+
+  <section class="screen" id="quiz">
+    <div class="progress">
+      <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+      <div class="progress-label" id="progress-label"></div>
+    </div>
+    <div class="card" id="question-card">
+      <div class="q-num" id="q-num"></div>
+      <h2 class="q-text" id="q-text"></h2>
+      <div class="options" id="options"></div>
+    </div>
+    <div class="reaction" id="reaction"></div>
+  </section>
+
+  <section class="screen" id="analysis">
+    <div class="spinner">🥭</div>
+    <p class="analysis-text" id="analysis-text"></p>
+    <div class="progress-bar wide"><div class="progress-fill" id="analysis-fill"></div></div>
+  </section>
+
+  <section class="screen" id="reveal">
+    <div class="reveal-mango">🥭</div>
+    <h1 class="mega reveal-title" id="reveal-title"></h1>
+    <p class="lead" id="reveal-subtitle"></p>
+    <button class="btn btn-big btn-pink" id="reveal-btn"></button>
+  </section>
+
+  <main class="screen landing" id="landing"></main>
+
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
